@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-11-26",
-  "versione": 143,
+  "ultimo_aggiornamento": "2026-12-03",
+  "versione": 144,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "7f0de8798596ec2bb814cef68360a051377236c1",
-  "generated_at": "2026-12-02T09:34:35.403Z",
+  "catalog_hash": "a14b826a01bda9b3bfdcffc0464797a0d74afdfa",
+  "generated_at": "2026-12-03T13:56:47.048Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -48,7 +48,7 @@
       "data_uscita": "",
       "fonte_scraper": "invitalia-incentivi",
       "url_origine": "https://www.invitalia.it/",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_nazionali"
       ],
@@ -95,7 +95,7 @@
       "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -111,8 +111,8 @@
         "commercio",
         "turismo"
       ],
-      "stato": "in_arrivo",
-      "descrizione_breve": "Avvisi pubblici Avviso pubblico per la concessione di contributi a valere sul Fondo di solidarietà regionale della pesca e dell’acquacoltura per compensare i danni da mancato reddito subiti delle imprese di pesca per effetto di eventi meteorologici Scade il: 0",
+      "stato": "chiuso",
+      "descrizione_breve": "Avvisi pubblici Avviso pubblico per la concessione di contributi a valere sul Fondo di solidarietà regionale della pesca e dell’acquacoltura per compensare i danni da mancato reddito subiti delle imprese di pesca per effetto di eventi meteorologici Scaduto Leg",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando Avviso pubblico per la concessione di contributi a valere sul Fondo di solidarietà regionale della pesca e dell’acquacoltura per compensare i danni da mancato reddito subiti delle imprese di pesca per effetto di eventi meteorologici. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -138,15 +138,15 @@
         "Controllare requisiti e ammissibilita per il livello regionale",
         "Preparare documentazione e scadenze principali"
       ],
-      "data_pubblicazione": "2026-12-02",
-      "data_uscita": "2026-12-02",
+      "data_pubblicazione": "",
+      "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "7a433602ac0d60bf045b969f7b110fd2e68b373f"
+      "hash_contenuto": "8e58f508403a08edee8831bc4e54e4d5827f4e18"
     },
     {
       "id": "regione-sicilia-bandi-avviso-pubblico-per-la-manifestazione-di-interesse-finalizzata-all-individuazion",
@@ -189,7 +189,7 @@
       "data_uscita": "2026-12-11",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -236,7 +236,7 @@
       "data_uscita": "2026-12-04",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -333,7 +333,7 @@
       "data_uscita": "2026-04-02",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -570,7 +570,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -618,7 +618,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -666,7 +666,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -823,7 +823,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -871,7 +871,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -919,7 +919,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1030,7 +1030,7 @@
       "data_uscita": "2021-07-01",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1141,7 +1141,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1189,7 +1189,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1237,7 +1237,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1285,7 +1285,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1433,7 +1433,7 @@
       "data_uscita": "2026-12-15",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1481,7 +1481,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1529,7 +1529,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-02",
+      "rilevato_il": "2026-12-03",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1957,6 +1957,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": false,
+  "changed": true,
   "source_errors": []
 }

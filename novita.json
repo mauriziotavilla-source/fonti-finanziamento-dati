@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-02T09:34:35.404Z",
+  "generated_at": "2026-12-03T13:56:47.048Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "7f0de8798596ec2bb814cef68360a051377236c1",
+  "catalog_hash": "a14b826a01bda9b3bfdcffc0464797a0d74afdfa",
   "counts": {
     "nuovi": 0,
-    "aggiornati": 0
+    "aggiornati": 1
   },
   "nuovi": [],
-  "aggiornati": [],
+  "aggiornati": [
+    {
+      "id": "regione-sicilia-bandi-avviso-pubblico-per-la-concessione-di-contributi-a-valere-sul-fondo-di-solidarie",
+      "nome": "Avviso pubblico per la concessione di contributi a valere sul Fondo di solidarietà regionale della pesca e dell’acquacoltura per compensare i danni da mancato reddito subiti delle imprese di pesca per effetto di eventi meteorologici",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-concessione-contributi-valere-fondo-solidarieta-regionale-pesca-acquacoltura-compensare-danni-mancato-reddito-subiti-imprese-pesca-effetto-eventi",
+      "data_pubblicazione": "",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "8e58f508403a08edee8831bc4e54e4d5827f4e18",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    }
+  ],
   "errori_fonti": []
 }
