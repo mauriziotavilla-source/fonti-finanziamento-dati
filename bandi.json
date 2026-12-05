@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-12-03",
-  "versione": 144,
+  "ultimo_aggiornamento": "2026-12-05",
+  "versione": 145,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "a14b826a01bda9b3bfdcffc0464797a0d74afdfa",
-  "generated_at": "2026-12-05T04:52:34.913Z",
+  "catalog_hash": "9b17508872f904faf965b4174b8ce28296e90fde",
+  "generated_at": "2026-12-05T14:46:57.741Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -205,8 +205,8 @@
         "commercio",
         "turismo"
       ],
-      "stato": "in_arrivo",
-      "descrizione_breve": "Avvisi pubblici Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità Scade il: 04/12/2026 - 23:59 Leggi di più",
+      "stato": "chiuso",
+      "descrizione_breve": "Avvisi pubblici Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità Scaduto Leggi di più",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -232,15 +232,15 @@
         "Controllare requisiti e ammissibilita per il livello regionale",
         "Preparare documentazione e scadenze principali"
       ],
-      "data_pubblicazione": "2026-12-04",
-      "data_uscita": "2026-12-04",
+      "data_pubblicazione": "",
+      "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
       "rilevato_il": "2026-12-05",
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "f1e5cfa77274b736940d0aa01c7a5ca54e5af490"
+      "hash_contenuto": "2f5c83c8358530add62986548db23c64d4e76a38"
     },
     {
       "id": "credito-imposta-40",
@@ -1957,6 +1957,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": false,
+  "changed": true,
   "source_errors": []
 }
