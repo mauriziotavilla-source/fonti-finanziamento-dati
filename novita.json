@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-05T14:46:57.741Z",
+  "generated_at": "2026-12-05T23:30:38.948Z",
   "source_run": "github-actions-scraper",
   "catalog_hash": "9b17508872f904faf965b4174b8ce28296e90fde",
   "counts": {
     "nuovi": 0,
-    "aggiornati": 1
+    "aggiornati": 0
   },
   "nuovi": [],
-  "aggiornati": [
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-riguardante-il-pagamento-di-compensazioni-per-mancati-redditi-do",
-      "nome": "Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-riguardante-pagamento-compensazioni-mancati-redditi-dovuti-all-interruzione-obbligatoria-continuativa-attivita-pesca-gamberi-profondita",
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "2f5c83c8358530add62986548db23c64d4e76a38",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
+  "aggiornati": [],
   "errori_fonti": []
 }
