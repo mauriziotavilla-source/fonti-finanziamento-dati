@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-12-05",
-  "versione": 145,
+  "ultimo_aggiornamento": "2026-12-10",
+  "versione": 146,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "9b17508872f904faf965b4174b8ce28296e90fde",
-  "generated_at": "2026-12-09T19:30:43.644Z",
+  "catalog_hash": "b70719671287eeaff81be250c7e0ce9809a455df",
+  "generated_at": "2026-12-10T11:44:19.609Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -48,58 +48,11 @@
       "data_uscita": "",
       "fonte_scraper": "invitalia-incentivi",
       "url_origine": "https://www.invitalia.it/",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_nazionali"
       ],
       "hash_contenuto": "f50cb90e194956d4253279388c2d4da3c8cf5e74"
-    },
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-per-il-finanziamento-di-interventi-diretti-ad-incrementare-il-mo",
-      "nome": "AVVISO PUBBLICO PER IL FINANZIAMENTO DI INTERVENTI DIRETTI AD INCREMENTARE IL MOVIMENTO TURISTICO INVERNALE TRAMITE LA REALIZZAZIONE E LA PRESENTAZIONE DI NATALIZI E INSTALLAZIONI TEMPORANEE E SCENOGRAFIE LUMINOSE NEI COMUNI DELLA SICILIA",
-      "programma": "Regione Siciliana",
-      "livello": "regionale",
-      "settori": [
-        "artigianato",
-        "commercio",
-        "turismo"
-      ],
-      "stato": "chiuso",
-      "descrizione_breve": "Avvisi pubblici AVVISO PUBBLICO PER IL FINANZIAMENTO DI INTERVENTI DIRETTI AD INCREMENTARE IL MOVIMENTO TURISTICO INVERNALE TRAMITE LA REALIZZAZIONE E LA PRESENTAZIONE DI NATALIZI E INSTALLAZIONI TEMPORANEE E SCENOGRAFIE LUMINOSE NEI COMUNI DELLA SICILIA Scadu",
-      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando AVVISO PUBBLICO PER IL FINANZIAMENTO DI INTERVENTI DIRETTI AD INCREMENTARE IL MOVIMENTO TURISTICO INVERNALE TRAMITE LA REALIZZAZIONE E LA PRESENTAZIONE DI NATALIZI E INSTALLAZIONI TEMPORANEE E SCENOGRAFIE LUMINOSE NEI COMUNI DELLA SICILIA. Territorio: Sicilia.",
-      "cofinanziamento": "",
-      "budget_totale": "",
-      "beneficiari": [
-        "PMI",
-        "Imprese siciliane",
-        "Enti locali"
-      ],
-      "territorio": "Sicilia",
-      "scadenze": [],
-      "requisiti": [
-        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
-      ],
-      "documenti": [
-        "Avviso ufficiale",
-        "Domanda di partecipazione",
-        "Documenti richiesti dal portale"
-      ],
-      "topic_esempio": [],
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-dipartimento-turismo-sport-spettacolo",
-      "checklist": [
-        "Aprire il link ufficiale e verificare l'avviso completo",
-        "Controllare requisiti e ammissibilita per il livello regionale",
-        "Preparare documentazione e scadenze principali"
-      ],
-      "data_pubblicazione": "",
-      "data_uscita": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
-      "notifica_topics": [
-        "bandi_regionali"
-      ],
-      "hash_contenuto": "c3788dc81a66d425dec630d44bdfcfc059d36375"
     },
     {
       "id": "regione-sicilia-bandi-avviso-pubblico-per-la-concessione-di-contributi-a-valere-sul-fondo-di-solidarie",
@@ -142,58 +95,11 @@
       "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_regionali"
       ],
       "hash_contenuto": "8e58f508403a08edee8831bc4e54e4d5827f4e18"
-    },
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-per-la-manifestazione-di-interesse-finalizzata-all-individuazion",
-      "nome": "AVVISO PUBBLICO per la manifestazione di interesse finalizzata all’individuazione dei beneficiari della compensazione economica a sostegno degli operatori del comparto pesca nell’area di Licata, nell’ambito del progetto “Gemini”",
-      "programma": "Regione Siciliana",
-      "livello": "regionale",
-      "settori": [
-        "artigianato",
-        "commercio",
-        "turismo"
-      ],
-      "stato": "in_arrivo",
-      "descrizione_breve": "Avvisi pubblici AVVISO PUBBLICO per la manifestazione di interesse finalizzata all’individuazione dei beneficiari della compensazione economica a sostegno degli operatori del comparto pesca nell’area di Licata, nell’ambito del progetto “Gemini” Scade il: 11/12",
-      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando AVVISO PUBBLICO per la manifestazione di interesse finalizzata all’individuazione dei beneficiari della compensazione economica a sostegno degli operatori del comparto pesca nell’area di Licata, nell’ambito del progetto “Gemini”. Territorio: Sicilia.",
-      "cofinanziamento": "",
-      "budget_totale": "",
-      "beneficiari": [
-        "PMI",
-        "Imprese siciliane",
-        "Enti locali"
-      ],
-      "territorio": "Sicilia",
-      "scadenze": [],
-      "requisiti": [
-        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
-      ],
-      "documenti": [
-        "Avviso ufficiale",
-        "Domanda di partecipazione",
-        "Documenti richiesti dal portale"
-      ],
-      "topic_esempio": [],
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-manifestazione-interesse-finalizzata-all-individuazione-beneficiari-compensazione-economica-sostegno-operatori-comparto-pesca-nell-area-licata",
-      "checklist": [
-        "Aprire il link ufficiale e verificare l'avviso completo",
-        "Controllare requisiti e ammissibilita per il livello regionale",
-        "Preparare documentazione e scadenze principali"
-      ],
-      "data_pubblicazione": "2026-12-11",
-      "data_uscita": "2026-12-11",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
-      "notifica_topics": [
-        "bandi_regionali"
-      ],
-      "hash_contenuto": "244bcdf5923bf04fafcdbace85e891a645201808"
     },
     {
       "id": "regione-sicilia-bandi-avviso-pubblico-riguardante-il-pagamento-di-compensazioni-per-mancati-redditi-do",
@@ -236,7 +142,7 @@
       "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -333,7 +239,7 @@
       "data_uscita": "2026-04-02",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -570,7 +476,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -618,7 +524,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -666,7 +572,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -823,7 +729,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -871,7 +777,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -919,7 +825,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1000,7 +906,7 @@
         "turismo"
       ],
       "stato": "in_arrivo",
-      "descrizione_breve": "995 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perme",
+      "descrizione_breve": "997 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perme",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando https://ricercadocumentale.regione.sicilia.it. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -1030,11 +936,11 @@
       "data_uscita": "2021-07-01",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "5e2c3e09190b78b7d34f0c37d6cc6ca251b469ba"
+      "hash_contenuto": "8196a594bc53c63d2e17c1b5a3ffaad4fac93c69"
     },
     {
       "id": "mimit-investimenti-sostenibili-40-2026",
@@ -1141,7 +1047,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1189,7 +1095,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1237,7 +1143,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1285,7 +1191,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1393,6 +1299,53 @@
       "url_origine": "https://www.regione.sicilia.it/la-regione-informa/attivita-produttive-presentati-4-nuovi-bandi-sviluppo-imprese-innovazione"
     },
     {
+      "id": "regione-sicilia-bandi-procedura-negoziata-senza-bando-di-cui-all-articolo-50-comma-1-lettera-c-del-d-l",
+      "nome": "PROCEDURA NEGOZIATA SENZA BANDO, DI CUI ALL’ARTICOLO 50, COMMA 1, LETTERA C) DEL D.LGS. 36/2023 RELATIVA AGLI “Interventi di manutenzione straordinaria per il miglioramento sismico e l’efficientamento energetico delle Case di Guardia della diga di Paceco,",
+      "programma": "Regione Siciliana",
+      "livello": "regionale",
+      "settori": [
+        "artigianato",
+        "commercio",
+        "turismo"
+      ],
+      "stato": "in_arrivo",
+      "descrizione_breve": "Avvisi pubblici PROCEDURA NEGOZIATA SENZA BANDO, DI CUI ALL’ARTICOLO 50, COMMA 1, LETTERA C) DEL D.LGS. 36/2023 RELATIVA AGLI “Interventi di manutenzione straordinaria per il miglioramento sismico e l’efficientamento energetico delle Case di Guardia della diga",
+      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando PROCEDURA NEGOZIATA SENZA BANDO, DI CUI ALL’ARTICOLO 50, COMMA 1, LETTERA C) DEL D.LGS. 36/2023 RELATIVA AGLI “Interventi di manutenzione straordinaria per il miglioramento sismico e l’efficientamento energetico delle Case di Guardia della diga di Paceco,. Territorio: Sicilia.",
+      "cofinanziamento": "",
+      "budget_totale": "",
+      "beneficiari": [
+        "PMI",
+        "Imprese siciliane",
+        "Enti locali"
+      ],
+      "territorio": "Sicilia",
+      "scadenze": [],
+      "requisiti": [
+        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
+      ],
+      "documenti": [
+        "Avviso ufficiale",
+        "Domanda di partecipazione",
+        "Documenti richiesti dal portale"
+      ],
+      "topic_esempio": [],
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/procedura-negoziata-senza-bando-cui-all-articolo-50-comma-1-lettera-c-dlgs-362023-relativa-agli-interventi-manutenzione-straordinaria-miglioramento-sismico-l",
+      "checklist": [
+        "Aprire il link ufficiale e verificare l'avviso completo",
+        "Controllare requisiti e ammissibilita per il livello regionale",
+        "Preparare documentazione e scadenze principali"
+      ],
+      "data_pubblicazione": "2026-12-31",
+      "data_uscita": "2026-12-31",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
+      "rilevato_il": "2026-12-10",
+      "notifica_topics": [
+        "bandi_regionali"
+      ],
+      "hash_contenuto": "030e0fc7ed44581e657d3aa737a076174cb9b56b"
+    },
+    {
       "id": "regione-sicilia-bandi-progetto-interventi-di-manutenzione-straordinaria-su-pista-forestale-in-conglome",
       "nome": "Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune di Bronte (CT) Conclusione avviso di indagine di mercato",
       "programma": "Regione Siciliana",
@@ -1433,7 +1386,7 @@
       "data_uscita": "2026-12-15",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1481,7 +1434,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1529,7 +1482,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-09",
+      "rilevato_il": "2026-12-10",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1957,6 +1910,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": false,
+  "changed": true,
   "source_errors": []
 }

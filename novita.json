@@ -1,12 +1,40 @@
 {
-  "generated_at": "2026-12-09T19:30:43.645Z",
+  "generated_at": "2026-12-10T11:44:19.610Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "9b17508872f904faf965b4174b8ce28296e90fde",
+  "catalog_hash": "b70719671287eeaff81be250c7e0ce9809a455df",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 0
+    "nuovi": 1,
+    "aggiornati": 1
   },
-  "nuovi": [],
-  "aggiornati": [],
+  "nuovi": [
+    {
+      "id": "regione-sicilia-bandi-procedura-negoziata-senza-bando-di-cui-all-articolo-50-comma-1-lettera-c-del-d-l",
+      "nome": "PROCEDURA NEGOZIATA SENZA BANDO, DI CUI ALL’ARTICOLO 50, COMMA 1, LETTERA C) DEL D.LGS. 36/2023 RELATIVA AGLI “Interventi di manutenzione straordinaria per il miglioramento sismico e l’efficientamento energetico delle Case di Guardia della diga di Paceco,",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/procedura-negoziata-senza-bando-cui-all-articolo-50-comma-1-lettera-c-dlgs-362023-relativa-agli-interventi-manutenzione-straordinaria-miglioramento-sismico-l",
+      "data_pubblicazione": "2026-12-31",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "030e0fc7ed44581e657d3aa737a076174cb9b56b",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    }
+  ],
+  "aggiornati": [
+    {
+      "id": "regione-sicilia-bandi-https-ricercadocumentale-regione-sicilia-it",
+      "nome": "https://ricercadocumentale.regione.sicilia.it",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
+      "data_pubblicazione": "2021-07-01",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "8196a594bc53c63d2e17c1b5a3ffaad4fac93c69",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    }
+  ],
   "errori_fonti": []
 }
