@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-10T11:44:19.610Z",
+  "generated_at": "2026-12-11T04:51:30.701Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "b70719671287eeaff81be250c7e0ce9809a455df",
+  "catalog_hash": "137319c6bd9327d30e32128deab72b34b37ed9e4",
   "counts": {
     "nuovi": 1,
     "aggiornati": 1
   },
   "nuovi": [
     {
-      "id": "regione-sicilia-bandi-procedura-negoziata-senza-bando-di-cui-all-articolo-50-comma-1-lettera-c-del-d-l",
-      "nome": "PROCEDURA NEGOZIATA SENZA BANDO, DI CUI ALL’ARTICOLO 50, COMMA 1, LETTERA C) DEL D.LGS. 36/2023 RELATIVA AGLI “Interventi di manutenzione straordinaria per il miglioramento sismico e l’efficientamento energetico delle Case di Guardia della diga di Paceco,",
+      "id": "regione-sicilia-bandi-s-14-pa-prot-n-133203-del-10-12-2026-avviso-pubblico-di-manifestazione-di-intere",
+      "nome": "S. 14 PA- PROT. N. 133203 DEL 10.12.2026- AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA SENZA BANDO PER L'AFFIDAMENTO DEL SERVIZIO DI SORVEGLIANZA SANITARIA E MEDICO COMPET",
       "livello": "regionale",
       "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/procedura-negoziata-senza-bando-cui-all-articolo-50-comma-1-lettera-c-dlgs-362023-relativa-agli-interventi-manutenzione-straordinaria-miglioramento-sismico-l",
-      "data_pubblicazione": "2026-12-31",
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/s-14-pa-prot-n-133203-10122026-avviso-pubblico-manifestazione-interesse-l-individuazione-operatori-economici-invitare-alla-procedura-negoziata-senza-bando-l",
+      "data_pubblicazione": "2026-12-10",
       "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "030e0fc7ed44581e657d3aa737a076174cb9b56b",
+      "hash_contenuto": "b054023129bb364b4357983dd4c8f70061074a2d",
       "notifica_topics": [
         "bandi_regionali"
       ]
@@ -30,7 +30,7 @@
       "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
       "data_pubblicazione": "2021-07-01",
       "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "8196a594bc53c63d2e17c1b5a3ffaad4fac93c69",
+      "hash_contenuto": "8db62270c0937a96eaeaec1841f1abe3de7bc15f",
       "notifica_topics": [
         "bandi_regionali"
       ]
