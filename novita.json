@@ -1,40 +1,12 @@
 {
-  "generated_at": "2026-12-11T04:51:30.701Z",
+  "generated_at": "2026-12-11T22:31:14.487Z",
   "source_run": "github-actions-scraper",
   "catalog_hash": "137319c6bd9327d30e32128deab72b34b37ed9e4",
   "counts": {
-    "nuovi": 1,
-    "aggiornati": 1
+    "nuovi": 0,
+    "aggiornati": 0
   },
-  "nuovi": [
-    {
-      "id": "regione-sicilia-bandi-s-14-pa-prot-n-133203-del-10-12-2026-avviso-pubblico-di-manifestazione-di-intere",
-      "nome": "S. 14 PA- PROT. N. 133203 DEL 10.12.2026- AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA SENZA BANDO PER L'AFFIDAMENTO DEL SERVIZIO DI SORVEGLIANZA SANITARIA E MEDICO COMPET",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/s-14-pa-prot-n-133203-10122026-avviso-pubblico-manifestazione-interesse-l-individuazione-operatori-economici-invitare-alla-procedura-negoziata-senza-bando-l",
-      "data_pubblicazione": "2026-12-10",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "b054023129bb364b4357983dd4c8f70061074a2d",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
-  "aggiornati": [
-    {
-      "id": "regione-sicilia-bandi-https-ricercadocumentale-regione-sicilia-it",
-      "nome": "https://ricercadocumentale.regione.sicilia.it",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
-      "data_pubblicazione": "2021-07-01",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "8db62270c0937a96eaeaec1841f1abe3de7bc15f",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
+  "nuovi": [],
+  "aggiornati": [],
   "errori_fonti": []
 }

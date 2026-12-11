@@ -4,7 +4,7 @@
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
   "catalog_hash": "137319c6bd9327d30e32128deab72b34b37ed9e4",
-  "generated_at": "2026-12-11T04:51:30.700Z",
+  "generated_at": "2026-12-11T22:31:14.487Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -1957,6 +1957,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": true,
+  "changed": false,
   "source_errors": []
 }
