@@ -4,7 +4,7 @@
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
   "catalog_hash": "16a92fc2d08a2a9798ebd3d0f1fb1b3dabe65168",
-  "generated_at": "2026-12-16T08:11:17.453Z",
+  "generated_at": "2026-12-16T20:28:08.510Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -1605,7 +1605,7 @@
         "commercio",
         "turismo"
       ],
-      "stato": "in_arrivo",
+      "stato": "chiuso",
       "descrizione_breve": "Avvisi pubblici S. 14 PA- PROT. N. 133203 DEL 10.12.2026- AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA SENZA BANDO PER L'AFFIDAMENTO DEL SERVIZIO DI SORVEGLIANZA SANITARIA E MED",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando S. 14 PA- PROT. N. 133203 DEL 10.12.2026- AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI DA INVITARE ALLA PROCEDURA NEGOZIATA SENZA BANDO PER L'AFFIDAMENTO DEL SERVIZIO DI SORVEGLIANZA SANITARIA E MEDICO COMPET. Territorio: Sicilia.",
       "cofinanziamento": "",
