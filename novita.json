@@ -1,53 +1,12 @@
 {
-  "generated_at": "2026-12-15T17:13:33.521Z",
+  "generated_at": "2026-12-16T08:11:17.453Z",
   "source_run": "github-actions-scraper",
   "catalog_hash": "16a92fc2d08a2a9798ebd3d0f1fb1b3dabe65168",
   "counts": {
-    "nuovi": 1,
-    "aggiornati": 2
+    "nuovi": 0,
+    "aggiornati": 0
   },
-  "nuovi": [
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-per-manifestazione-di-interesse-di-operatori-economici-da-invita",
-      "nome": "Avviso Pubblico per manifestazione di interesse di operatori economici da invitare a una RdO su MePA per l’eventuale affidamento-Ragusa",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-manifestazione-interesse-operatori-economici-invitare-una-rdo-mepa-l-eventuale-affidamento-ragusa",
-      "data_pubblicazione": "2026-12-21",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "65f9e9ed1f31c96265772e5478d5c6d403e72f9d",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
-  "aggiornati": [
-    {
-      "id": "regione-sicilia-bandi-https-ricercadocumentale-regione-sicilia-it",
-      "nome": "https://ricercadocumentale.regione.sicilia.it",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
-      "data_pubblicazione": "2021-07-01",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "53cef576771ab7446e77e4cdd640eb5e44f91023",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    },
-    {
-      "id": "regione-sicilia-bandi-progetto-interventi-di-manutenzione-straordinaria-su-pista-forestale-in-conglome",
-      "nome": "Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune di Bronte (CT) Conclusione avviso di indagine di mercato",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/progetto-interventi-manutenzione-straordinaria-pista-forestale-conglomerato-bituminoso-ricadente-all-interno-demanio-forestale-regionale-alto-simeto-distretto",
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "c1657d889ed55f3c3e681857715670e06fdde68d",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
+  "nuovi": [],
+  "aggiornati": [],
   "errori_fonti": []
 }
