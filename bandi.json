@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-12-15",
-  "versione": 148,
+  "ultimo_aggiornamento": "2026-12-17",
+  "versione": 149,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "16a92fc2d08a2a9798ebd3d0f1fb1b3dabe65168",
-  "generated_at": "2026-12-17T03:39:37.129Z",
+  "catalog_hash": "8880bccdf56e839ea8334efd8c959ba345c69a3f",
+  "generated_at": "2026-12-17T11:58:29.888Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -906,7 +906,7 @@
         "turismo"
       ],
       "stato": "in_arrivo",
-      "descrizione_breve": "999 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perme",
+      "descrizione_breve": "1000 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perm",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando https://ricercadocumentale.regione.sicilia.it. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -940,7 +940,7 @@
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "53cef576771ab7446e77e4cdd640eb5e44f91023"
+      "hash_contenuto": "f5d5bf95a83c0cadee39a9c8c5902f49b873f74f"
     },
     {
       "id": "mimit-investimenti-sostenibili-40-2026",
@@ -1957,6 +1957,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": false,
+  "changed": true,
   "source_errors": []
 }
