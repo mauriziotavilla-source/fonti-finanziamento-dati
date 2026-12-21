@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-21T13:39:13.597Z",
+  "generated_at": "2026-12-21T23:51:35.447Z",
   "source_run": "github-actions-scraper",
   "catalog_hash": "6b26e9e2358a53452e3b698bb147706dcf67a639",
   "counts": {
     "nuovi": 0,
-    "aggiornati": 1
+    "aggiornati": 0
   },
   "nuovi": [],
-  "aggiornati": [
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-per-manifestazione-di-interesse-di-operatori-economici-da-invita",
-      "nome": "Avviso Pubblico per manifestazione di interesse di operatori economici da invitare a una RdO su MePA per l’eventuale affidamento-Ragusa",
-      "livello": "regionale",
-      "programma": "Regione Siciliana",
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-manifestazione-interesse-operatori-economici-invitare-una-rdo-mepa-l-eventuale-affidamento-ragusa",
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "9a644cd930a36b5a176d5d5e90e5616c409b612b",
-      "notifica_topics": [
-        "bandi_regionali"
-      ]
-    }
-  ],
+  "aggiornati": [],
   "errori_fonti": []
 }
