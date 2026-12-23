@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-23T03:46:45.517Z",
+  "generated_at": "2026-12-23T12:46:28.980Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "6b26e9e2358a53452e3b698bb147706dcf67a639",
+  "catalog_hash": "e6b06a9eec7037ab71381ab86a6c6c08fa0f5c61",
   "counts": {
     "nuovi": 0,
-    "aggiornati": 0
+    "aggiornati": 1
   },
   "nuovi": [],
-  "aggiornati": [],
+  "aggiornati": [
+    {
+      "id": "regione-sicilia-bandi-https-ricercadocumentale-regione-sicilia-it",
+      "nome": "https://ricercadocumentale.regione.sicilia.it",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
+      "data_pubblicazione": "2021-07-01",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "1c57970868bd4b7e55667887979604fdca6c6a4e",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    }
+  ],
   "errori_fonti": []
 }

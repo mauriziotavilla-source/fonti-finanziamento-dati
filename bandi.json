@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-12-21",
-  "versione": 150,
+  "ultimo_aggiornamento": "2026-12-23",
+  "versione": 151,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "6b26e9e2358a53452e3b698bb147706dcf67a639",
-  "generated_at": "2026-12-23T03:46:45.517Z",
+  "catalog_hash": "e6b06a9eec7037ab71381ab86a6c6c08fa0f5c61",
+  "generated_at": "2026-12-23T12:46:28.980Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -100,53 +100,6 @@
         "bandi_regionali"
       ],
       "hash_contenuto": "9a644cd930a36b5a176d5d5e90e5616c409b612b"
-    },
-    {
-      "id": "regione-sicilia-bandi-avviso-pubblico-riguardante-il-pagamento-di-compensazioni-per-mancati-redditi-do",
-      "nome": "Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità",
-      "programma": "Regione Siciliana",
-      "livello": "regionale",
-      "settori": [
-        "artigianato",
-        "commercio",
-        "turismo"
-      ],
-      "stato": "chiuso",
-      "descrizione_breve": "Avvisi pubblici Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità Scaduto Leggi di più",
-      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità. Territorio: Sicilia.",
-      "cofinanziamento": "",
-      "budget_totale": "",
-      "beneficiari": [
-        "PMI",
-        "Imprese siciliane",
-        "Enti locali"
-      ],
-      "territorio": "Sicilia",
-      "scadenze": [],
-      "requisiti": [
-        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
-      ],
-      "documenti": [
-        "Avviso ufficiale",
-        "Domanda di partecipazione",
-        "Documenti richiesti dal portale"
-      ],
-      "topic_esempio": [],
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-riguardante-pagamento-compensazioni-mancati-redditi-dovuti-all-interruzione-obbligatoria-continuativa-attivita-pesca-gamberi-profondita",
-      "checklist": [
-        "Aprire il link ufficiale e verificare l'avviso completo",
-        "Controllare requisiti e ammissibilita per il livello regionale",
-        "Preparare documentazione e scadenze principali"
-      ],
-      "data_pubblicazione": "",
-      "data_uscita": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-23",
-      "notifica_topics": [
-        "bandi_regionali"
-      ],
-      "hash_contenuto": "2f5c83c8358530add62986548db23c64d4e76a38"
     },
     {
       "id": "credito-imposta-40",
@@ -906,7 +859,7 @@
         "turismo"
       ],
       "stato": "in_arrivo",
-      "descrizione_breve": "1000 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perm",
+      "descrizione_breve": "1001 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perm",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando https://ricercadocumentale.regione.sicilia.it. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -940,7 +893,7 @@
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "f5d5bf95a83c0cadee39a9c8c5902f49b873f74f"
+      "hash_contenuto": "1c57970868bd4b7e55667887979604fdca6c6a4e"
     },
     {
       "id": "mimit-investimenti-sostenibili-40-2026",
@@ -1957,6 +1910,6 @@
       "url_origine": "https://www.lazioinnova.it/lazio-valore/"
     }
   ],
-  "changed": false,
+  "changed": true,
   "source_errors": []
 }
