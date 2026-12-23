@@ -1,10 +1,10 @@
 {
   "ultimo_aggiornamento": "2026-12-23",
-  "versione": 151,
+  "versione": 152,
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
-  "catalog_hash": "e6b06a9eec7037ab71381ab86a6c6c08fa0f5c61",
-  "generated_at": "2026-12-23T12:46:28.980Z",
+  "catalog_hash": "4b32de1e793bb7422551abcc8b481334dec5fdad",
+  "generated_at": "2026-12-23T22:20:22.196Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -859,7 +859,7 @@
         "turismo"
       ],
       "stato": "in_arrivo",
-      "descrizione_breve": "1001 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perm",
+      "descrizione_breve": "1003 risultati (più recenti) Nella pagina sono visualizzati 206 risultati più recenti. Per effettuare ricerche su tutti i documenti pubblicati nella presente sezione a partire dal 01.07.2021 è disponibile nel menù laterale sinistro un modulo dedicato, che perm",
       "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando https://ricercadocumentale.regione.sicilia.it. Territorio: Sicilia.",
       "cofinanziamento": "",
       "budget_totale": "",
@@ -893,7 +893,7 @@
       "notifica_topics": [
         "bandi_regionali"
       ],
-      "hash_contenuto": "1c57970868bd4b7e55667887979604fdca6c6a4e"
+      "hash_contenuto": "0888a6d2ba77c91b71be84ded11aed1ee6f8fa60"
     },
     {
       "id": "mimit-investimenti-sostenibili-40-2026",
@@ -1299,53 +1299,6 @@
       "hash_contenuto": "030e0fc7ed44581e657d3aa737a076174cb9b56b"
     },
     {
-      "id": "regione-sicilia-bandi-progetto-interventi-di-manutenzione-straordinaria-su-pista-forestale-in-conglome",
-      "nome": "Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune di Bronte (CT) Conclusione avviso di indagine di mercato",
-      "programma": "Regione Siciliana",
-      "livello": "regionale",
-      "settori": [
-        "artigianato",
-        "commercio",
-        "turismo"
-      ],
-      "stato": "chiuso",
-      "descrizione_breve": "Avvisi pubblici Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune di Bronte (CT) Conclusione avviso di indagine",
-      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune di Bronte (CT) Conclusione avviso di indagine di mercato. Territorio: Sicilia.",
-      "cofinanziamento": "",
-      "budget_totale": "",
-      "beneficiari": [
-        "PMI",
-        "Imprese siciliane",
-        "Enti locali"
-      ],
-      "territorio": "Sicilia",
-      "scadenze": [],
-      "requisiti": [
-        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
-      ],
-      "documenti": [
-        "Avviso ufficiale",
-        "Domanda di partecipazione",
-        "Documenti richiesti dal portale"
-      ],
-      "topic_esempio": [],
-      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/progetto-interventi-manutenzione-straordinaria-pista-forestale-conglomerato-bituminoso-ricadente-all-interno-demanio-forestale-regionale-alto-simeto-distretto",
-      "checklist": [
-        "Aprire il link ufficiale e verificare l'avviso completo",
-        "Controllare requisiti e ammissibilita per il livello regionale",
-        "Preparare documentazione e scadenze principali"
-      ],
-      "data_pubblicazione": "",
-      "data_uscita": "",
-      "fonte_scraper": "regione-sicilia-bandi",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-23",
-      "notifica_topics": [
-        "bandi_regionali"
-      ],
-      "hash_contenuto": "c1657d889ed55f3c3e681857715670e06fdde68d"
-    },
-    {
       "id": "ue-funding-opportunities-research-and-innovation-funding-2007-2013",
       "nome": "Research and Innovation funding 2007 - 2013",
       "programma": "UE Funding Opportunities",
@@ -1692,6 +1645,100 @@
       ],
       "fonte_scraper": "manual_seed",
       "url_origine": "https://www.invitalia.it/cosa-facciamo/creiamo-nuove-aziende/smartstart-italia"
+    },
+    {
+      "id": "regione-sicilia-bandi-st-messina-avviso-pubblico-di-manifestazione-di-interesse-servizio-di-sorveglian",
+      "nome": "ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio di sorveglianza sanitaria e medico competente – Annualità 2027 – Lotto unico",
+      "programma": "Regione Siciliana",
+      "livello": "regionale",
+      "settori": [
+        "artigianato",
+        "commercio",
+        "turismo"
+      ],
+      "stato": "in_arrivo",
+      "descrizione_breve": "Avvisi pubblici ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio di sorveglianza sanitaria e medico competente – Annualità 2027 – Lotto unico Scade il: 11/01/2027 - 12:00 Leggi di più",
+      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio di sorveglianza sanitaria e medico competente – Annualità 2027 – Lotto unico. Territorio: Sicilia.",
+      "cofinanziamento": "",
+      "budget_totale": "",
+      "beneficiari": [
+        "PMI",
+        "Imprese siciliane",
+        "Enti locali"
+      ],
+      "territorio": "Sicilia",
+      "scadenze": [],
+      "requisiti": [
+        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
+      ],
+      "documenti": [
+        "Avviso ufficiale",
+        "Domanda di partecipazione",
+        "Documenti richiesti dal portale"
+      ],
+      "topic_esempio": [],
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/st-messina-avviso-pubblico-manifestazione-interesse-servizio-sorveglianza-sanitaria-medico-competente-annualita-2027-lotto-unico",
+      "checklist": [
+        "Aprire il link ufficiale e verificare l'avviso completo",
+        "Controllare requisiti e ammissibilita per il livello regionale",
+        "Preparare documentazione e scadenze principali"
+      ],
+      "data_pubblicazione": "2027-01-11",
+      "data_uscita": "2027-01-11",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
+      "rilevato_il": "2026-12-23",
+      "notifica_topics": [
+        "bandi_regionali"
+      ],
+      "hash_contenuto": "4e2552ac21b8455de9ac713a69ab6fd387cd0a72"
+    },
+    {
+      "id": "regione-sicilia-bandi-st-messina-avviso-pubblico-di-manifestazione-di-interesse-servizio-integrato-di-",
+      "nome": "ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio integrato di contabilità interna e paghe – Annualità 2027",
+      "programma": "Regione Siciliana",
+      "livello": "regionale",
+      "settori": [
+        "artigianato",
+        "commercio",
+        "turismo"
+      ],
+      "stato": "in_arrivo",
+      "descrizione_breve": "Avvisi pubblici ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio integrato di contabilità interna e paghe – Annualità 2027 Scade il: 11/01/2027 - 12:00 Leggi di più",
+      "partecipazione": "Verificare sul sito ufficiale chi puo partecipare al bando ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio integrato di contabilità interna e paghe – Annualità 2027. Territorio: Sicilia.",
+      "cofinanziamento": "",
+      "budget_totale": "",
+      "beneficiari": [
+        "PMI",
+        "Imprese siciliane",
+        "Enti locali"
+      ],
+      "territorio": "Sicilia",
+      "scadenze": [],
+      "requisiti": [
+        "Verificare requisiti e soggetti ammissibili sul portale ufficiale"
+      ],
+      "documenti": [
+        "Avviso ufficiale",
+        "Domanda di partecipazione",
+        "Documenti richiesti dal portale"
+      ],
+      "topic_esempio": [],
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/st-messina-avviso-pubblico-manifestazione-interesse-servizio-integrato-contabilita-interna-paghe-annualita-2027",
+      "checklist": [
+        "Aprire il link ufficiale e verificare l'avviso completo",
+        "Controllare requisiti e ammissibilita per il livello regionale",
+        "Preparare documentazione e scadenze principali"
+      ],
+      "data_pubblicazione": "2027-01-11",
+      "data_uscita": "2027-01-11",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
+      "rilevato_il": "2026-12-23",
+      "notifica_topics": [
+        "bandi_regionali"
+      ],
+      "hash_contenuto": "92e029f6787d230d5e1de5044939ec4403225406"
     },
     {
       "id": "sicilia-step-fesr-2026",

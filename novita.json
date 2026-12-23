@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-23T12:46:28.980Z",
+  "generated_at": "2026-12-23T22:20:22.197Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "e6b06a9eec7037ab71381ab86a6c6c08fa0f5c61",
+  "catalog_hash": "4b32de1e793bb7422551abcc8b481334dec5fdad",
   "counts": {
-    "nuovi": 0,
+    "nuovi": 2,
     "aggiornati": 1
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "regione-sicilia-bandi-st-messina-avviso-pubblico-di-manifestazione-di-interesse-servizio-di-sorveglian",
+      "nome": "ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio di sorveglianza sanitaria e medico competente – Annualità 2027 – Lotto unico",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/st-messina-avviso-pubblico-manifestazione-interesse-servizio-sorveglianza-sanitaria-medico-competente-annualita-2027-lotto-unico",
+      "data_pubblicazione": "2027-01-11",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "4e2552ac21b8455de9ac713a69ab6fd387cd0a72",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    },
+    {
+      "id": "regione-sicilia-bandi-st-messina-avviso-pubblico-di-manifestazione-di-interesse-servizio-integrato-di-",
+      "nome": "ST-MESSINA - AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE Servizio integrato di contabilità interna e paghe – Annualità 2027",
+      "livello": "regionale",
+      "programma": "Regione Siciliana",
+      "link_ufficiale": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/st-messina-avviso-pubblico-manifestazione-interesse-servizio-integrato-contabilita-interna-paghe-annualita-2027",
+      "data_pubblicazione": "2027-01-11",
+      "fonte_scraper": "regione-sicilia-bandi",
+      "hash_contenuto": "92e029f6787d230d5e1de5044939ec4403225406",
+      "notifica_topics": [
+        "bandi_regionali"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "regione-sicilia-bandi-https-ricercadocumentale-regione-sicilia-it",
@@ -16,7 +43,7 @@
       "link_ufficiale": "https://ricercadocumentale.regione.sicilia.it/",
       "data_pubblicazione": "2021-07-01",
       "fonte_scraper": "regione-sicilia-bandi",
-      "hash_contenuto": "1c57970868bd4b7e55667887979604fdca6c6a4e",
+      "hash_contenuto": "0888a6d2ba77c91b71be84ded11aed1ee6f8fa60",
       "notifica_topics": [
         "bandi_regionali"
       ]
