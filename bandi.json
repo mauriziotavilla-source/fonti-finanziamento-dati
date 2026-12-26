@@ -4,7 +4,7 @@
   "regione_focus": "sicilia",
   "nota": "Le scadenze possono cambiare. Verifica sempre i siti ufficiali prima di presentare domanda.",
   "catalog_hash": "4b32de1e793bb7422551abcc8b481334dec5fdad",
-  "generated_at": "2026-12-25T22:14:27.876Z",
+  "generated_at": "2026-12-26T03:32:21.411Z",
   "generated_by": "scripts/scraper/run.js",
   "bandi": [
     {
@@ -48,7 +48,7 @@
       "data_uscita": "",
       "fonte_scraper": "invitalia-incentivi",
       "url_origine": "https://www.invitalia.it/",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_nazionali"
       ],
@@ -95,7 +95,7 @@
       "data_uscita": "",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -192,7 +192,7 @@
       "data_uscita": "2026-04-02",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -429,7 +429,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -477,7 +477,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -525,7 +525,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -682,7 +682,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -730,7 +730,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -778,7 +778,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -889,7 +889,7 @@
       "data_uscita": "2021-07-01",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1000,7 +1000,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1048,7 +1048,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1096,7 +1096,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1144,7 +1144,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1292,7 +1292,7 @@
       "data_uscita": "2026-12-31",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1340,7 +1340,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1388,7 +1388,7 @@
       "data_uscita": "",
       "fonte_scraper": "ue-funding-opportunities",
       "url_origine": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls_en",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_europei"
       ],
@@ -1542,7 +1542,7 @@
       "data_uscita": "2026-12-10",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1687,7 +1687,7 @@
       "data_uscita": "2027-01-11",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
@@ -1734,7 +1734,7 @@
       "data_uscita": "2027-01-11",
       "fonte_scraper": "regione-sicilia-bandi",
       "url_origine": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi",
-      "rilevato_il": "2026-12-25",
+      "rilevato_il": "2026-12-26",
       "notifica_topics": [
         "bandi_regionali"
       ],
